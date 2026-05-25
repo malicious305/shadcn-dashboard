@@ -1,0 +1,32 @@
+import AppBarChart from "@/components/AppBarChart";
+import { Button } from "@/components/ui/button";
+import { CirclePlus } from "lucide-react";
+import Image from "next/image";
+import CardList from "@/components/CardList";
+import AppPieChart from "@/components/AppPieChart";
+import TodoList from "@/components/TodoList";
+import AppAreaChart from "@/components/AppAreaChart";
+export default function Home() {
+  return (
+    <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-4 gap-4">
+        <div className="bg-primary-foreground p-4 rounded-lg lg:col-span-2 xl:col-span1 2xl:col-span-2">
+          <AppBarChart />
+        </div>
+        <div className="bg-primary-foreground p-4 rounded-lg">
+          <CardList title='Latest Transactions'/>
+        </div>
+        <div className="bg-primary-foreground p-4 rounded-lg">
+          <AppPieChart />
+        </div>
+        <div className="bg-primary-foreground p-4 rounded-lg">
+         <TodoList />
+        </div>
+        <div className="bg-primary-foreground p-4 rounded-lg lg:col-span-2 xl:col-span1 2xl:col-span-2">
+          <AppAreaChart />
+        </div>
+        <div className="bg-primary-foreground p-4 rounded-lg">
+            <CardList title='Popular Content'/>
+        </div>
+    </div>
+  );
+}
